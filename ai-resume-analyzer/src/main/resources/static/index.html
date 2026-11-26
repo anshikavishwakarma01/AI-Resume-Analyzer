@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>AI Resume Analyzer</h1>
+        <p>Upload your resume and job description to see how well they match.</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Resume Analysis Form -->
+        <section class="card">
+            <h2>1. Upload Your Resume (PDF)</h2>
+            <input type="file" id="pdfFile" accept="application/pdf">
+
+            <h2>2. Enter Job Description</h2>
+            <textarea id="jobDescription" rows="8"
+                placeholder="Paste the job description here..."></textarea>
+
+            <button id="analyzeBtn">Analyze Resume</button>
+            <p id="status" class="status"></p>
+        </section>
+
+        <!-- Analysis Result -->
+        <section class="card hidden" id="resultCard">
+            <h2>Analysis Result</h2>
+
+            <div class="score-row">
+                <div class="score-circle" id="scoreCircle">0</div>
+                <p id="summary"></p>
+            </div>
+
+            <h3>Matching Skills</h3>
+            <div class="chips green" id="matchingSkills"></div>
+
+            <h3>Missing Skills</h3>
+            <div class="chips red" id="missingSkills"></div>
+
+            <h3>Improvement Suggestions</h3>
+            <ul id="suggestions"></ul>
+        </section>
+
+        <!-- Previous Reports -->
+        <section class="card">
+            <h2>Previous Reports</h2>
+            <div id="reportList"></div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
